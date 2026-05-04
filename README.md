@@ -20,7 +20,7 @@
 I'm a **Generative AI Engineer** with 5+ years of experience building and deploying production-grade LLM systems across enterprise environments. I specialize in:
 
 - 🔍 **RAG Architectures** — scalable retrieval-augmented generation pipelines using FAISS, Pinecone, Weaviate, and ChromaDB
-- 🤖 **Multi-Agent Workflows** — LangChain & LlamaIndex orchestration with dynamic tool selection and memory management
+- 🤖 **Multi-Agent Workflows** — LangChain & LlamaIndex orchestration with Model Context Protocol (MCP), structured tool invocation, dynamic tool selection, and memory management
 - ⚡ **LLM Inference Optimization** — latency reduction, batching, caching, and efficient embedding strategies
 - ☁️ **MLOps & Cloud Deployment** — end-to-end CI/CD, model monitoring, and scalable data pipelines on AWS, Azure, and GCP
 
@@ -37,7 +37,7 @@ Currently building enterprise GenAI solutions at **Verizon**, with prior experie
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B2D8B?style=flat-square&logoColor=white)
 
-**Models:** GPT-4, LLaMA, Mistral &nbsp;|&nbsp; **Techniques:** RAG, Hybrid Search, Re-ranking, Fine-tuning (LoRA/PEFT), Prompt Engineering (Zero-shot, Few-shot, CoT)
+**Models:** GPT-4, LLaMA, Mistral &nbsp;|&nbsp;**Agent Protocols:** Model Context Protocol (MCP), Function Calling, Tool Abstraction;**Techniques:** RAG, Hybrid Search, Re-ranking, Fine-tuning (LoRA/PEFT), Prompt Engineering (Zero-shot, Few-shot, CoT)
 
 ---
 
