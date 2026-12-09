@@ -1,6 +1,6 @@
 ## Sathvika Reddy K
 
-**Senior AI Engineer** building production LLM systems for healthcare.
+**AI Engineer** building production LLM systems for healthcare.
 5+ years across healthcare, telecom and fintech, currently at **ERISA Recovery**.
 
 [LinkedIn](https://www.linkedin.com/in/sathvikareddy6678) · [Email](mailto:sathvikareddy507@gmail.com)
@@ -29,15 +29,19 @@ Earlier: a RAG assistant on Azure OpenAI at Verizon (27% lower latency, 31% high
 
 <sub>These systems were built for employers, so the code is private. I'm glad to walk through the design in an interview.</sub>
 
-### Tech
+### AI skillset
 
-| Area | Tools |
+| Area | What I work with |
 |---|---|
-| LLMs | Azure OpenAI, Azure AI Foundry, vLLM, Ollama, LangChain, RAG, prompt engineering, LLM evaluation |
-| Backend | Python, FastAPI, SSE streaming, REST APIs, SQL Server |
-| Cloud | Azure (Function Apps, Container Apps, AI Document Intelligence, De-identification Service, AI Search, Key Vault), AWS (S3, Lambda, Glue) |
-| ML and data | PyTorch, TensorFlow, scikit-learn, Spark, Airflow, FAISS |
-| Delivery | Docker, Kubernetes, Azure DevOps CI/CD, GitHub Actions, MLflow |
+| LLM engineering | Azure OpenAI, Azure AI Foundry, GPT models, prompt engineering (zero-shot, few-shot, chain-of-thought), structured outputs, hallucination reduction, LLM evaluation and model benchmarking |
+| Model serving | vLLM, Ollama, GPU model serving, FastAPI, SSE streaming, context-window and inference tuning |
+| RAG and retrieval | LangChain, embeddings, semantic search, chunking and ingestion pipelines, FAISS, Azure AI Search, Pinecone, Weaviate, ChromaDB |
+| Agents and workflows | Multi-step LLM workflows, tool and API calling, LLM + rules hybrid pipelines, batch AI jobs |
+| Document AI | OCR with Azure AI Document Intelligence, summarization, entity extraction, timeline generation, call summarization |
+| Responsible AI | PHI de-identification, HIPAA-compliant deployment, shadow testing against production, SHAP, LIME |
+| Machine learning | PyTorch, TensorFlow, Keras, scikit-learn, NLP and text classification, predictive modeling, anomaly detection, feature engineering |
+| MLOps and cloud | Azure (Function Apps, Container Apps, Key Vault, managed identity, DevOps CI/CD), AWS (S3, Lambda, Glue), Docker, Kubernetes, MLflow, GitHub Actions |
+| Data | Python, SQL Server, Spark, Airflow, Kafka, ETL pipelines |
 
 ### Experience
 
