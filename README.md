@@ -3,7 +3,7 @@
 **AI Engineer** building production LLM systems for healthcare.
 5+ years across healthcare, telecom and fintech, currently at **ERISA Recovery**.
 
-[Portfolio](https://sathvikak.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sathvikareddy6678) · [Email](mailto:sathvikareddy507@gmail.com)
+[Portfolio](https://sathvika-portfolio-ten.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sathvikareddy6678) · [Email](mailto:sathvikareddy507@gmail.com)
 
 ---
 
