@@ -1,9 +1,9 @@
-## Sathvika Reddy K
+## Sathvika K
 
-**AI Engineer** building production LLM systems for healthcare.
+**Generative AI Engineer** building production LLM systems: agents, RAG, LLM serving and ML pipelines.
 5+ years across healthcare, telecom and fintech, currently at **ERISA Recovery**.
 
-[Portfolio](https://sathvika-portfolio-ten.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sathvikareddy6678) · [Email](mailto:sathvikareddy507@gmail.com)
+[Portfolio](https://sathvika-portfolio-ten.vercel.app/) · [Resume](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fsathvika-portfolio-ten.vercel.app%2FSathvika-K-Resume.docx) · [LinkedIn](https://www.linkedin.com/in/sathvikareddy6678) · [Email](mailto:sathvikareddy507@gmail.com)
 
 ---
 
@@ -33,10 +33,10 @@ Earlier: a RAG assistant on Azure OpenAI at Verizon (27% lower latency, 31% high
 
 | Area | What I work with |
 |---|---|
-| LLM engineering | Azure OpenAI, Azure AI Foundry, GPT models, prompt engineering (zero-shot, few-shot, chain-of-thought), structured outputs, hallucination reduction, LLM evaluation and model benchmarking |
+| LLM engineering | Azure OpenAI, Azure AI Foundry, GPT models, prompt engineering (zero-shot, few-shot, chain-of-thought), structured outputs, hallucination reduction, LLM evaluation and model benchmarking, fine-tuning (LoRA, QLoRA, PEFT) |
 | Model serving | vLLM, Ollama, GPU model serving, FastAPI, SSE streaming, context-window and inference tuning |
-| RAG and retrieval | LangChain, embeddings, semantic search, chunking and ingestion pipelines, FAISS, Azure AI Search, Pinecone, Weaviate, ChromaDB |
-| Agents and workflows | Multi-step LLM workflows, tool and API calling, LLM + rules hybrid pipelines, batch AI jobs |
+| RAG and retrieval | LangChain, LlamaIndex, embeddings, semantic search, chunking and ingestion pipelines, FAISS, Azure AI Search, Pinecone, Weaviate, ChromaDB |
+| Agents and workflows | LLM agents, multi-step LLM workflows, tool and API calling, LLM + rules hybrid pipelines, batch AI jobs |
 | Document AI | OCR with Azure AI Document Intelligence, summarization, entity extraction, timeline generation, call summarization |
 | Responsible AI | PHI de-identification, HIPAA-compliant deployment, shadow testing against production, SHAP, LIME |
 | Machine learning | PyTorch, TensorFlow, Keras, scikit-learn, NLP and text classification, predictive modeling, anomaly detection, feature engineering |
