@@ -1,9 +1,9 @@
-## Sathvika K
+## Sathvika Kottha
 
 **AI Engineer** building production LLM systems: agents, RAG, LLM serving and ML pipelines.
 5+ years across healthcare, telecom and fintech, currently at **ERISA Recovery**.
 
-[Portfolio](https://sathvika-k.vercel.app/) · [Resume](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fsathvika-k.vercel.app%2FSathvika-K-Resume.docx) · [LinkedIn](https://www.linkedin.com/in/sathvikareddy6678) · [Email](mailto:sathvikareddy507@gmail.com)
+[Portfolio](https://sathvika-k.vercel.app/) · [Resume](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fsathvika-k.vercel.app%2FSathvika-Kottha-Resume.docx) · [LinkedIn](https://www.linkedin.com/in/sathvikareddy6678) · [Email](mailto:sathvikareddy507@gmail.com)
 
 ---
 
