@@ -20,7 +20,7 @@ I design and ship LLM services that people rely on for real decisions, in regula
 
 | System | What it does | Result |
 |---|---|---|
-| AI Backlog Triage & Recommendation Engine | Reviews records open 90+ days and recommends close, reassign or follow up. LLM reads notes, Python decides. | Validated on 30,000+ records; approved for daily leadership reporting |
+| LLM-Powered Aged Pipeline Analyzer | Reviews records open 90+ days and recommends close, reassign or follow up. LLM reads notes, Python decides. | Validated on 30,000+ records; approved for daily leadership reporting |
 | Medical Document Timeline Summarizer | Builds dated event timelines and analysis reports from scanned documents and medical notes. | Model only sees de-identified text; nightly shadow runs compare against production |
 | Similar-Case Scoring Engine | Ranks historical cases most like a new one using 3 matching tiers and 29 reason-code weights. | Fully deterministic and explainable |
 | LLM-Powered Call Summarization Pipeline | Summarizes calls and links each summary to the correct record. | Two-tier verification tested on 305 calls; serving moved from Ollama to vLLM |
